@@ -1,6 +1,6 @@
-### Slayfel - Slayer task only account
+## Slayfel - Slayer task only account
 
-# The Rules:
+### The Rules:
 1. The only monster I can kill is the current Slayer target.
 2. I can only train skills using drops from tasks or random event rewards.
 3. All shops are out of bounds except Slayer masters
@@ -11,7 +11,7 @@ To complete a quest I must already have the Slayer level required for the monste
 
 I am allowed to train skills such as mining, agility, thieving etc if they are part of the requirements for an available quest, but only to the required level and no further (except through books/lamps).
 
-# Short term goals:
+### Short term goals:
 Dueling rings
 Slayer helm
 Dragon defender (through Hill Giant tasks)
