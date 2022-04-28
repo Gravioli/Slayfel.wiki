@@ -1,3 +1,3 @@
 Welcome to the Slayfel wiki!
 
-[[Rules]]
+[[the rules|Rules]]
