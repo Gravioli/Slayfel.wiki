@@ -3,23 +3,22 @@
 ## The Rules:
 ### 1. The only monster I can kill is the current Slayer target.
 Exception to this is if the kill is part of an available quest (more on this further down).
-2. I can only train skills using drops from tasks or random event rewards.
-3. All shops are out of bounds except Slayer masters
+### 2. I can only train skills using drops from tasks or random event rewards.
 
+### 3. All shops are banned except Slayer masters.
+
+## Quests:
 Quests can be complete if they have some relation to the Slayer skill. They must either unlock a Slayer monster or master, provide Slayer XP as part of the reward or unlock a Slayer based area.
 
 To complete a quest I must already have the Slayer level required for the monster or master it unlocks.
 
 I am allowed to train skills such as mining, agility, thieving etc if they are part of the requirements for an available quest, but only to the required level and no further (except through books/lamps).
 
-## Short term goals:
-Dueling rings
-Slayer helm
-Dragon defender (through Hill Giant tasks)
-Prayer potions (training Herblore using task drops)
+## Misc Rules:
+#1. I am allowed to pick up floor items such as hammer, spade, pieces of armour, weapons.
+I will not use the drop trick to pick up many of an item in a short period of time however.
+#2. TBC
 
-Long term goals:
-75 crafting for Slayer ring
 
 
 
