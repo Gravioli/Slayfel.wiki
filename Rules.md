@@ -1,19 +1,17 @@
-Slayfel - Slayer task only ironman account
+## Slayfel - Slayer task only account
 
-Restrictions
-Can only kill current Slayer target
-Can only train skills using drops from Slayer tasks or random events
-Cannot buy from shops aside from Slayer masters.
-Druidic ritual can be done if meats are obtained from tasks (potions can only be made using drops from tasks)
+# The Rules:
+1. The only monster I can kill is the current Slayer target.
+2. I can only train skills using drops from tasks or random event rewards.
+3. All shops are out of bounds except Slayer masters
 
-I can do quests but only if:
-1. The quest unlocks a new slayer monster
-2. I already have the slayer level for that monster
-or
-The quest needs to be done for access to a Slayer master (Shilo)
+Quests can be complete if they have some relation to the Slayer skill. They must either unlock a Slayer monster or master, provide Slayer XP as part of the reward or unlock a Slayer based area.
 
+To complete a quest I must already have the Slayer level required for the monster or master it unlocks.
 
-Short term goals:
+I am allowed to train skills such as mining, agility, thieving etc if they are part of the requirements for an available quest, but only to the required level and no further (except through books/lamps).
+
+# Short term goals:
 Dueling rings
 Slayer helm
 Dragon defender (through Hill Giant tasks)
