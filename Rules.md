@@ -1,4 +1,4 @@
-## Slayfel - Slayer task only account
+### Slayfel - Slayer task only account
 
 # The Rules:
 1. The only monster I can kill is the current Slayer target.
