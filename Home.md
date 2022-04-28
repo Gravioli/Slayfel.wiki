@@ -1,3 +1,4 @@
 Welcome to the Slayfel wiki!
 
-[[the rules|Rules]]
+Please take some time to check the [[rules|Rules]] and [[goals|Goals]] for the account.
+
