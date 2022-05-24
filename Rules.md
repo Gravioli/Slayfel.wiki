@@ -6,6 +6,7 @@ Exception to this is if the kill is part of an available quest (more on this fur
 ### 2. I can only train skills using consumable drops from tasks or random event rewards.
 
 ### 3. All shops are banned except Slayer masters.
+Although I can tan hides.
 
 ## Quests:
 Quests can be complete if they have some relation to the Slayer skill. They must either unlock a Slayer monster or master, provide Slayer XP as part of the reward or unlock a Slayer based area.
