@@ -1,4 +1,4 @@
-A list of tasks complete and notable happenings during.
+A list of completed Slayer tasks and notable levels/drops obtained.
 
 1. 34? Goblins
 2. 49? Cows
@@ -8,3 +8,6 @@ A list of tasks complete and notable happenings during.
 6. 33 Monkeys
 7. 30 Cows
 8. 49? Skeletons
+
+
+(Question mark means the amount needs to be verified from footage).
