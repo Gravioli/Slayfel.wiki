@@ -3,7 +3,7 @@
 ## The Rules:
 ### 1. The only monster I can kill is the current Slayer target.
 Exception to this is if the kill is part of an available quest (more on this further down).
-### 2. I can only train skills using drops from tasks or random event rewards.
+### 2. I can only train skills using consumable drops from tasks or random event rewards.
 
 ### 3. All shops are banned except Slayer masters.
 
