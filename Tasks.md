@@ -8,6 +8,11 @@ A list of completed Slayer tasks and notable levels/drops obtained.
 6. 33 Monkeys
 7. 30 Cows
 8. 49? Skeletons
+9. ?
+10. ?
+11. ?
+12. 15 Kalphite
+13. 42 Cows
 
 
 (Question mark means the amount needs to be verified from footage).
