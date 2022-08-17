@@ -19,5 +19,6 @@ A list of completed Slayer tasks and notable levels/drops obtained.
 17. Monkeys
 18. Dwarves
 19. 41 Cows
+20. 42 Bears
 
 (Question mark means the amount needs to be verified from footage).
